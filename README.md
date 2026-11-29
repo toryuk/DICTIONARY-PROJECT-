@@ -1,1 +1,28 @@
 # DICTIONARY-PROJECT-
+
+NAME: EDIKAN UBONG UKPONG
+MATRIC NO:BHU/26/04/10/0019
+
+
+NAME:Shannon Akonti Oyiza
+MATRIC NO:BHU/26/04/05/0005
+
+
+
+
+NAME:Eke Sonia
+MATRIC NO::BHU/26/04/10/0015
+
+
+
+NAME:Odinaka success chiamaka 
+MATRIC NO:BHU/26/04/09/0064
+
+
+
+
+
+Name:Victor onoshioagbe Blessing 
+Matric no:BHU/26/04/10/0002
+
+
