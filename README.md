@@ -1,3 +1,4 @@
+<img width="1600" height="836" alt="1000570333" src="https://github.com/user-attachments/assets/72ae52f9-7514-4b62-a0f3-0f9d485a7bab" />
 # DICTIONARY-PROJECT-
 
 NAME: EDIKAN UBONG UKPONG
